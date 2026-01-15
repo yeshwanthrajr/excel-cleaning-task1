@@ -1,0 +1,27 @@
+# Task 1 – Excel Data Cleaning & Formatting
+
+## Dataset
+Netflix Movies and TV Shows dataset
+
+## Tool Used
+Microsoft Excel
+
+## Objective
+The objective of this task was to understand how to clean and prepare real-world datasets by identifying common data quality issues and applying appropriate cleaning techniques using Excel.
+
+## Steps Performed
+- Imported the raw dataset and preserved it separately to maintain data integrity
+- Reviewed columns to identify missing values and data inconsistencies
+- Removed duplicate records using appropriate key identifiers
+- Standardized text fields to ensure consistency
+- Corrected date and categorical formats where required
+- Added a Data_Quality_Notes column to document observations during the cleaning process
+
+## Files Included
+- Raw_Data.xlsx – Original dataset without any modifications  
+- cleaned_dataset.xlsx – Cleaned and formatted dataset  
+- cleaned_dataset.csv – CSV version of the cleaned dataset  
+
+## Outcome
+The final dataset is clean, structured, and ready for further analysis.  
+This task helped in understanding the importance of data preprocessing and maintaining clean data pipelines.
